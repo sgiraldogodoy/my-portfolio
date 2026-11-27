@@ -98,6 +98,32 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    title: "Software Security",
+    description:
+      "Capture-the-flag binary exploitation, OverTheWire wargames, and reverse-engineering a game to find hidden keys.",
+    details:
+      "Hands-on work from WPI's Software Security course, where the goal was to think like an attacker: take apart real programs, find what they hide, and bend them to do something new.",
+    highlights: [
+      "Analyzed and exploited software binaries in capture-the-flag challenges to recover hidden keys (flags).",
+      "Solved OverTheWire Bandit levels over SSH, using Linux command-line tools to uncover each level's password.",
+      "Reverse-engineered a Pokémon game running in an emulator to locate hidden keys, then modified it to raise health and beat stronger opponents.",
+    ],
+    tech: ["Reverse Engineering", "Binary Exploitation", "Linux", "CTF"],
+  },
+  {
+    title: "Computer Networks",
+    description:
+      "A socket-level HTTP client and server in C/C++, plus a simulator of the transport and network layers.",
+    details:
+      "Projects from WPI's Computer Networks course, built from the socket level up to understand how each layer of the network stack works.",
+    highlights: [
+      "Wrote a client and server that talk to each other and to real port-80 websites through HTTP GET requests and responses.",
+      "Used Unix socket programming throughout, working directly with how the network layers fit together.",
+      "Built a simulator of the transport and network layers with variable messages and packets, routing with Dijkstra's algorithm.",
+    ],
+    tech: ["C", "C++", "Sockets", "Networking"],
+  },
+  {
     title: "Vintage Movie Vault",
     description:
       "A secure MERN app where every user keeps a private, persistent movie collection behind JWT authentication.",
@@ -153,32 +179,6 @@ export const projects: Project[] = [
       "Data preprocessing and augmentation to help the models generalize.",
     ],
     tech: ["Python", "PyTorch", "Deep Learning"],
-  },
-  {
-    title: "Software Security",
-    description:
-      "Capture-the-flag binary exploitation, OverTheWire wargames, and reverse-engineering a game to find hidden keys.",
-    details:
-      "Hands-on work from WPI's Software Security course, where the goal was to think like an attacker: take apart real programs, find what they hide, and bend them to do something new.",
-    highlights: [
-      "Analyzed and exploited software binaries in capture-the-flag challenges to recover hidden keys (flags).",
-      "Solved OverTheWire Bandit levels over SSH, using Linux command-line tools to uncover each level's password.",
-      "Reverse-engineered a Pokémon game running in an emulator to locate hidden keys, then modified it to raise health and beat stronger opponents.",
-    ],
-    tech: ["Reverse Engineering", "Binary Exploitation", "Linux", "CTF"],
-  },
-  {
-    title: "Computer Networks",
-    description:
-      "A socket-level HTTP client and server in C/C++, plus a simulator of the transport and network layers.",
-    details:
-      "Projects from WPI's Computer Networks course, built from the socket level up to understand how each layer of the network stack works.",
-    highlights: [
-      "Wrote a client and server that talk to each other and to real port-80 websites through HTTP GET requests and responses.",
-      "Used Unix socket programming throughout, working directly with how the network layers fit together.",
-      "Built a simulator of the transport and network layers with variable messages and packets, routing with Dijkstra's algorithm.",
-    ],
-    tech: ["C", "C++", "Sockets", "Networking"],
   },
   {
     title: "Robotic Manipulation System",
